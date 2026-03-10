@@ -1,6 +1,6 @@
 # Full-Stack React Application
 
-A full-stack web application with React frontend and Node.js/Express backend with user authentication.
+A Pet Shop Website for pet products. Include pet's solution, pet consultation, emergency vet chat, pet food, pet age calculator, pet food recipes etc 
 
 ## Frontend
 - React + Vite
